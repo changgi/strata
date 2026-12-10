@@ -1,0 +1,14 @@
+{
+  "name": "Strata — 매장유산 조사·보존 대장",
+  "short_name": "Strata",
+  "description": "매장유산 대장의 발견신고·허가 통지 10일·착수 1년·완료신고 20일·보존조치·보고서 2년·귀속 90일을 여덟 신호로 점검하는 정적 도구.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1efe7",
+  "theme_color": "#2c4636",
+  "lang": "ko",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

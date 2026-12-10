@@ -1,0 +1,10 @@
+{
+  "name": "strata",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Strata — 매장유산 발견신고·공사중지·발굴허가 통지 10일·착수 1년·완료신고 20일·보존조치·보고서 2년·유물 귀속 90일을 여덟 신호로 점검하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": { "test": "node --test tests/", "e2e": "python3 scripts/e2e_check.py", "live": "python3 scripts/live_check.py" },
+  "devDependencies": {}
+}
